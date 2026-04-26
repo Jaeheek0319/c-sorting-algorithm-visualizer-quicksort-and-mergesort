@@ -1,0 +1,2 @@
+# c-sorting-algorithm-visualizer-quicksort-and-mergesort
+This project guides you through implementing and visualizing the Quicksort and Mergesort algorithms in C++. You will build a console-based application that allows users to select an algorithm, adjust visualization speed, and use custom or randomly generated arrays to observe the sorting process step-by-step, complete with performance metrics.
